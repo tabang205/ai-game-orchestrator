@@ -6,6 +6,11 @@ __pycache__/
 *.py[cod]
 .pytest_cache/
 
+# PyInstaller Build Artifacts
+build/
+dist/
+*.spec
+
 # Secrets & Logs
 .env
 .env.*
